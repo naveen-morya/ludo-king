@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fully Functional Ludo AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <canvas id="ludo" width="600" height="600"></canvas>
+    
+    <div id="ui">
+        <h2 id="turn-indicator">Red's Turn</h2>
+        <div id="msg">Roll the dice to start!</div>
+        
+        <div id="dice-container" onclick="humanRoll()">
+            <div id="dice-value">Roll</div>
+        </div>
+        
+        <div id="log"></div>
+
+
+
+        <div class="settings">
+            <h3>Player Settings (Bot Toggle)</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" id="bot0"> Player 1 (Red Bot)</label>
+                <label><input type="checkbox" id="bot1" checked> Player 2 (Green Bot)</label>
+                <label><input type="checkbox" id="bot2" checked> Player 3 (Yellow Bot)</label>
+                <label><input type="checkbox" id="bot3" checked> Player 4 (Blue Bot)</label>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="game.js"></script>
+</body>
+</html>
